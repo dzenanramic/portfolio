@@ -38,21 +38,21 @@ const sections: { heading: string; projects: Project[] }[] = [
       },
       {
         title: "Pazi! Ispit",
-        url: "https://pazi-ispit-web.vercel.app",
+        url: "https://pazi.dzelog.com",
         code: "pazi-ispit-web",
         desc: "Odbrojavanje do ispita i štoperica za učenje. Radi i bez interneta.",
         tech: "TypeScript, PWA",
       },
       {
         title: "Vaktovrijeme",
-        url: "https://vaktovrijeme.vercel.app/",
+        url: "https://vaktovrijeme.dzelog.com/",
         code: "vaktovrijeme",
         desc: "Namaska vremena i vremenska prognoza za odabrani grad.",
         tech: "TypeScript",
       },
       {
         title: "Ramazansko odbrojavanje",
-        url: "https://ramadan-countdown-two.vercel.app",
+        url: "https://ramazan.dzelog.com",
         code: "ramadan-countdown",
         desc: "Odbrojavanje do ramazana za Bosnu i Hercegovinu.",
         tech: "HTML, CSS, JavaScript",
@@ -64,7 +64,7 @@ const sections: { heading: string; projects: Project[] }[] = [
     projects: [
       {
         title: "Musafir Banja Luka",
-        url: "https://musafir-bl.vercel.app/?page=home",
+        url: "https://musafir.dzelog.com/?page=home",
         code: "musafir-bl",
         desc: "Vodič za putnike: hrana pogodna za muslimane, mjesta za obilazak i namaz.",
         tech: "HTML, JavaScript",
