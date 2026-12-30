@@ -44,27 +44,6 @@ const sections: { heading: string; projects: Project[] }[] = [
         tech: "TypeScript, PWA",
       },
       {
-        title: "My Wardrobe",
-        url: "https://my-wardrobe1.vercel.app/",
-        code: "my-wardrobe",
-        desc: "Učitajte svoju odjeću, uklonite pozadinu i digitalno kombinujte outfite.",
-        tech: "TypeScript",
-      },
-      {
-        title: "Halal Zagreb",
-        url: "https://halal-zagreb.vercel.app",
-        code: "halal-zagreb",
-        desc: "Pretraga halal-certificiranih lokacija u Zagrebu i okolici.",
-        tech: "TypeScript",
-      },
-      {
-        title: "Kako klanjati",
-        url: "https://kako-klanjati.vercel.app/",
-        code: "kako-klanjati",
-        desc: "Za one koji žele naučiti klanjati: abdest, namazi, Fatiha i kratke sure.",
-        tech: "TypeScript",
-      },
-      {
         title: "Vaktovrijeme",
         url: "https://vaktovrijeme.vercel.app/",
         code: "vaktovrijeme",
@@ -84,65 +63,18 @@ const sections: { heading: string; projects: Project[] }[] = [
     heading: "Web stranice",
     projects: [
       {
-        title: "Džemat Landsberg am Lech",
-        url: "https://medzlis-bl.vercel.app/",
-        code: "medzlis-bl",
-        desc: "Stranica Islamske zajednice Bošnjaka u Landsbergu, s događajima i plaćanjem putem PayPala.",
-        tech: "Next.js, TypeScript",
-      },
-      {
         title: "Musafir Banja Luka",
         url: "https://musafir-bl.vercel.app/?page=home",
         code: "musafir-bl",
         desc: "Vodič za putnike: hrana pogodna za muslimane, mjesta za obilazak i namaz.",
         tech: "HTML, JavaScript",
       },
-      {
-        title: "DžanAjla Studio",
-        url: "https://dzanajla.vercel.app",
-        code: "dzanajla",
-        desc: "Web shop ručnih radova s narudžbama putem emaila.",
-        tech: "Next.js, Supabase",
-      },
-      {
-        title: "Light&ConsulITing",
-        url: "https://my-app-eight-kohl-38.vercel.app",
-        desc: "Stranica za planiranje rasvjete i izradu web aplikacija.",
-        tech: "TypeScript",
-      },
-      {
-        title: "T&T Online Trade",
-        url: "https://ttonlinetrade.vercel.app",
-        code: "ttonlinetrade",
-        desc: "Stranica trgovine auto opremom.",
-        tech: "TypeScript",
-      },
-      {
-        title: "DEA Steel",
-        url: "https://dea-steel.vercel.app/",
-        code: "dea-steel",
-        desc: "Stranica firme za čelične konstrukcije.",
-        tech: "React, Vite",
-      },
-      {
-        title: "Majstor Elvir",
-        url: "https://handyman-seven-xi.vercel.app/",
-        code: "handyman",
-        desc: "Stranica za majstorske usluge.",
-        tech: "React, Vite",
-      },
-      {
-        title: "Sač — pite pod sačem",
-        url: "https://pite-pod-sacem.vercel.app/",
-        desc: "Stranica buregdžinice.",
-        tech: "Web",
-      },
     ],
   },
 ];
 
 const skills = [
-  "JavaScript", "TypeScript", "Python", "C/C++", "React", "Next.js",
+  "JavaScript", "TypeScript", "Python", "React", "Next.js",
   "SolidJS", "Node.js", "FastAPI", "PostgreSQL", "Docker", "MQTT",
 ];
 
