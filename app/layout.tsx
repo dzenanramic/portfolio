@@ -3,14 +3,14 @@ import { Special_Elite } from "next/font/google"; // 👈 import the font
 import "./globals.css";
 
 const specialElite = Special_Elite({
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   weight: "400",
   variable: "--font-special-elite", // optional if you want it in Tailwind theme
 });
 
 export const metadata: Metadata = {
-  title: "My Portfolio",
-  description: "Retro typewriter styled portfolio",
+  title: "Dženan Ramić – Portfolio",
+  description: "Web aplikacije i stranice Dženana Ramića",
 };
 
 export default function RootLayout({
@@ -19,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="bs">
       <body className={`${specialElite.className} antialiased`}>
         {children}
       </body>
