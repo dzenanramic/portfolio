@@ -1,5 +1,16 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Deployed: this is live
+
+This project is **publicly deployed** at <https://dzelog.com> from this server, built from this folder
+(`~/apps`). State as of 2026-12-31. Setup, control script and troubleshooting:
+`~/apps/server/README.md`.
+
+- **Publish a change:** `~/apps/server/server.sh up`. It builds from the working folders of
+  all apps, so uncommitted edits in any of them go live too. Ask the owner first.
+- **Check:** `~/apps/server/server.sh status`
+
+
 ## Getting Started
 
 First, run the development server:
